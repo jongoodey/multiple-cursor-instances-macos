@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# Get the directory where this app bundle is located
+APP_DIR="$(dirname "$(dirname "$(dirname "$0")")")"
+SCRIPT_DIR="$(dirname "$APP_DIR")"
+
+# Open Terminal and run the enhanced launcher
+osascript -e "tell application \"Terminal\"
+    activate
+    do script \"cd '$SCRIPT_DIR' && ./cursor-launcher-enhanced.sh\"
+end tell"
